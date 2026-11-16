@@ -94,6 +94,7 @@
         </StackPanel>
       </TabItem>
       <TabItem Header="Settings">
+        <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
         <StackPanel Margin="8" Spacing="10" MaxWidth="470">
           <TextBlock Text="AI practice coach" FontSize="20" FontWeight="SemiBold" />
           <TextBlock Text="Cloudflare Workers AI is the default: it runs Gemma 4 from Cloudflare's daily free allowance. Gemini is ready as an alternative provider if needed. Credentials are encrypted for this Windows account before they are saved locally." TextWrapping="Wrap" Opacity="0.75" />
@@ -110,9 +111,21 @@
           <TextBox x:Name="ModelBox" Text="@cf/google/gemma-4-26b-a4b-it" />
           <TextBlock Text="Minutes between prompts" />
           <NumericUpDown x:Name="IntervalBox" Minimum="5" Maximum="240" Value="30" />
-          <Button x:Name="SaveSettingsButton" Content="Save settings" HorizontalAlignment="Left" />
+          <StackPanel Orientation="Horizontal" Spacing="8">
+            <Button x:Name="SaveSettingsButton" Content="Save settings" />
+            <Button x:Name="ImportSettingsButton" Content="Import…" />
+            <Button x:Name="ExportSettingsButton" Content="Export…" />
+          </StackPanel>
           <TextBlock x:Name="SettingsStatus" TextWrapping="Wrap" Opacity="0.8" />
+          <TextBlock Text="Vocabulary sync" FontSize="20" FontWeight="SemiBold" Margin="0,12,0,0" />
+          <TextBlock Text="Use your existing Git authentication to merge words, translations, edits, and deletions. No API token or app registration is needed in LinguaLoop. Learning scores stay on this device." TextWrapping="Wrap" Opacity="0.75" />
+          <TextBlock Text="Git repository" />
+          <TextBox x:Name="VocabularyRepositoryBox" PlaceholderText="https://github.com/B00kk33per/LinguaLoop.git" />
+          <TextBlock Text="Vocabulary is stored in the separate lingualoop-vocabulary branch and has the same visibility as the repository. Git must be installed with working repository access. Sync before and after switching devices." TextWrapping="Wrap" Opacity="0.75" />
+          <Button x:Name="SyncVocabularyButton" Content="Sync vocabulary" HorizontalAlignment="Left" />
+          <TextBlock x:Name="VocabularySyncStatus" TextWrapping="Wrap" Opacity="0.8" />
         </StackPanel>
+        </ScrollViewer>
       </TabItem>
       </TabControl>
     </Grid>

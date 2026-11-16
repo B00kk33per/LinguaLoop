@@ -18,6 +18,8 @@ public sealed class SaveSettingsCommand : LoggedCommand
     protected override async Task ExecuteAsync(object? parameter)
     {
         var context = _context;
+        // Validate the portable values before changing any active settings.
+        var portable = SettingsTransfer.Capture(context);
         var settings = context.Settings;
         settings.Provider = context.ProviderBox.SelectedIndex == 1 ? AppSettings.GeminiProvider : AppSettings.CloudflareProvider;
         settings.CloudflareAccountId = context.CloudflareAccountIdBox.Text?.Trim();
@@ -30,6 +32,7 @@ public sealed class SaveSettingsCommand : LoggedCommand
         }
         settings.Model = string.IsNullOrWhiteSpace(context.ModelBox.Text) ? context.DefaultModelForSelectedProvider() : context.ModelBox.Text.Trim();
         settings.QuizIntervalMinutes = Convert.ToInt32(context.IntervalBox.Value ?? 30);
+        settings.VocabularyRepositoryUrl = portable.VocabularyRepositoryUrl!;
         await context.SettingsStore.SaveAsync(settings);
         context.ProviderTokenBox.Text = string.Empty;
         context.Coach = PracticeCoachFactory.Create(settings, _logger);

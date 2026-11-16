@@ -48,6 +48,9 @@ public partial class MainWindow : Window, IWindowCommandContext
         RefreshVocabularyButton.Command = new RefreshVocabularyCommand(this, _logger, onError);
         RefreshStatisticsButton.Command = new RefreshStatisticsCommand(this, _logger, onError);
         SaveSettingsButton.Command = new SaveSettingsCommand(this, _logger, onError);
+        ImportSettingsButton.Command = new ImportSettingsCommand(this, _logger, onError);
+        ExportSettingsButton.Command = new ExportSettingsCommand(this, _logger, onError);
+        SyncVocabularyButton.Command = new SyncVocabularyCommand(this, _logger, onError);
         _logger.Info("Main window initialized; application commands attached.");
         Opened += async (_, _) =>
         {
@@ -92,6 +95,8 @@ public partial class MainWindow : Window, IWindowCommandContext
     VocabularyRepository IWindowCommandContext.Repository => _repository;
     SettingsStore IWindowCommandContext.SettingsStore => _settingsStore;
     AppSettings IWindowCommandContext.Settings => _settings;
+    TextBox IWindowCommandContext.VocabularyRepositoryBox => VocabularyRepositoryBox;
+    TextBlock IWindowCommandContext.VocabularySyncStatus => VocabularySyncStatus;
     Card? IWindowCommandContext.CurrentCard { get => _currentCard; set => _currentCard = value; }
     bool IWindowCommandContext.IsCurrentCardReviewed { get => _isCurrentCardReviewed; set => _isCurrentCardReviewed = value; }
     PracticeExercise? IWindowCommandContext.CurrentExercise { get => _currentExercise; set => _currentExercise = value; }
@@ -157,6 +162,7 @@ public partial class MainWindow : Window, IWindowCommandContext
         ModelBox.Text = _settings.Model;
         CloudflareAccountIdBox.Text = _settings.CloudflareAccountId;
         IntervalBox.Value = _settings.QuizIntervalMinutes;
+        VocabularyRepositoryBox.Text = _settings.VocabularyRepositoryUrl;
         _aiCoach = PracticeCoachFactory.Create(_settings, _logger);
         SettingsStatus.Text = GetSettingsStatus();
         RestartQuizTimer();
@@ -480,6 +486,11 @@ public partial class MainWindow : Window, IWindowCommandContext
 
     private async Task ShowScheduledQuizAsync()
     {
+        if (BusyOverlay.IsVisible)
+        {
+            _logger.Info("Scheduled practice deferred while another operation is running.");
+            return;
+        }
         try
         {
             _logger.Info("Practice timer tick received; preparing the exercise before showing a notification.");

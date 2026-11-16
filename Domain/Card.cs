@@ -74,4 +74,7 @@ public sealed class AppSettings
     public string? ProtectedGeminiApiKey { get; set; }
     public string Model { get; set; } = DefaultCloudflareModel;
     public int QuizIntervalMinutes { get; set; } = 30;
+    public const string DefaultVocabularyRepository = "https://github.com/B00kk33per/LinguaLoop.git";
+    public string VocabularyRepositoryUrl { get; set; } = DefaultVocabularyRepository;
+    public string SyncDeviceId { get; set; } = Guid.NewGuid().ToString("N");
 }

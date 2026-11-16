@@ -25,6 +25,8 @@ public interface IWindowCommandContext
     TextBox ProviderTokenBox { get; }
     TextBox CloudflareAccountIdBox { get; }
     TextBox ModelBox { get; }
+    TextBox VocabularyRepositoryBox { get; }
+    TextBlock VocabularySyncStatus { get; }
     TextBlock PracticeStatus { get; }
     TextBlock FeedbackBox { get; }
     TextBlock HintVocabularyText { get; }

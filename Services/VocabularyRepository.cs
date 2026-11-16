@@ -4,13 +4,13 @@ using System.Text.Json;
 
 namespace LinguaLoop.Services;
 
-public sealed class VocabularyRepository
+public sealed partial class VocabularyRepository
 {
     private readonly string _connectionString;
 
-    public VocabularyRepository()
+    public VocabularyRepository(string? dataFolder = null)
     {
-        var dataFolder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "LinguaLoop");
+        dataFolder ??= Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "LinguaLoop");
         Directory.CreateDirectory(dataFolder);
         _connectionString = new SqliteConnectionStringBuilder { DataSource = Path.Combine(dataFolder, "lingualoop.db") }.ToString();
     }
@@ -95,6 +95,7 @@ public sealed class VocabularyRepository
             migration.CommandText = "ALTER TABLE cards ADD COLUMN semantic_profile_json TEXT NULL;";
             await migration.ExecuteNonQueryAsync();
         }
+        await InitializeSyncStateAsync(connection);
     }
 
     public async Task AddAsync(string prompt, string? translation, string promptLanguage)
