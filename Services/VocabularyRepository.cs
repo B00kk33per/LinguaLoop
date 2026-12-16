@@ -98,16 +98,32 @@ public sealed partial class VocabularyRepository
         await InitializeSyncStateAsync(connection);
     }
 
-    public async Task AddAsync(string prompt, string? translation, string promptLanguage)
+    public async Task<bool> AddAsync(string prompt, string? translation, string promptLanguage)
     {
         await using var connection = await OpenAsync();
+        using var transaction = connection.BeginTransaction();
+        var existing = connection.CreateCommand();
+        existing.Transaction = transaction;
+        existing.CommandText = "SELECT prompt FROM cards;";
+        await using (var reader = await existing.ExecuteReaderAsync())
+        {
+            while (await reader.ReadAsync())
+            {
+                if (string.Equals(reader.GetString(0).Trim(), prompt.Trim(), StringComparison.OrdinalIgnoreCase))
+                    return false;
+            }
+        }
+
         var command = connection.CreateCommand();
+        command.Transaction = transaction;
         command.CommandText = "INSERT INTO cards (prompt, translation, prompt_language, next_review_at) VALUES ($prompt, $translation, $language, $due);";
         command.Parameters.AddWithValue("$prompt", prompt.Trim());
         command.Parameters.AddWithValue("$translation", string.IsNullOrWhiteSpace(translation) ? DBNull.Value : translation.Trim());
         command.Parameters.AddWithValue("$language", promptLanguage);
         command.Parameters.AddWithValue("$due", DateTime.UtcNow.ToString("O"));
         await command.ExecuteNonQueryAsync();
+        transaction.Commit();
+        return true;
     }
 
     public async Task UpdateAsync(long id, string prompt, string? translation, string promptLanguage)

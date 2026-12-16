@@ -11,7 +11,11 @@ public sealed class AddVocabularyCommand(IWindowCommandContext context, AppLogge
         var prompt = context.NewPrompt.Text?.Trim();
         if (string.IsNullOrWhiteSpace(prompt)) { context.AddStatus.Text = "A word or sentence is required."; return; }
         var language = (context.PromptLanguage.SelectedItem as ComboBoxItem)?.Content?.ToString() ?? "English";
-        await context.Repository.AddAsync(prompt, context.NewTranslation.Text, language);
+        if (!await context.Repository.AddAsync(prompt, context.NewTranslation.Text, language))
+        {
+            context.AddStatus.Text = "This phrase already exists in your vocabulary.";
+            return;
+        }
         context.NewPrompt.Text = context.NewTranslation.Text = string.Empty;
         context.AddStatus.Text = "Added. It is ready to practise now.";
         await context.RefreshVocabularyAsync();
