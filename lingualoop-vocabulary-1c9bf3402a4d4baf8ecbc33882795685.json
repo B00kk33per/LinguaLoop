@@ -10,10 +10,17 @@
       "isDeleted": false
     },
     {
-      "prompt": "adolescent",
+      "prompt": "addict",
       "translation": null,
       "promptLanguage": "English",
-      "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "modifiedAt": "2026-12-16T22:27:54.3402893+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "adolescent",
+      "translation": "\u043F\u0456\u0434\u043B\u0456\u0442\u043E\u043A",
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3390044+00:00",
       "isDeleted": false
     },
     {
@@ -31,10 +38,24 @@
       "isDeleted": false
     },
     {
+      "prompt": "amplify",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3400287+00:00",
+      "isDeleted": false
+    },
+    {
       "prompt": "anxiety",
       "translation": null,
       "promptLanguage": "English",
       "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "attain",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3397838+00:00",
       "isDeleted": false
     },
     {
@@ -45,10 +66,17 @@
       "isDeleted": false
     },
     {
-      "prompt": "bile",
+      "prompt": "bias",
       "translation": null,
       "promptLanguage": "English",
-      "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "modifiedAt": "2026-12-16T22:27:54.3395659+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "bile",
+      "translation": "\u0436\u043E\u0432\u0447",
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.338766+00:00",
       "isDeleted": false
     },
     {
@@ -67,16 +95,16 @@
     },
     {
       "prompt": "blush",
-      "translation": null,
+      "translation": "\u0447\u0435\u0440\u0432\u043E\u043D\u0456\u0442\u0438",
       "promptLanguage": "English",
-      "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "modifiedAt": "2026-12-16T22:27:54.3386588+00:00",
       "isDeleted": false
     },
     {
       "prompt": "brood",
-      "translation": null,
+      "translation": "\u043C\u0456\u0437\u043A\u0443\u0432\u0430\u0442\u0438",
       "promptLanguage": "English",
-      "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "modifiedAt": "2026-12-16T22:27:54.3387066+00:00",
       "isDeleted": false
     },
     {
@@ -101,6 +129,41 @@
       "isDeleted": false
     },
     {
+      "prompt": "clash",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3399529+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "clergy",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.339693+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "clumsy",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3400776+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "concave",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3397283+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "contagion",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3396217+00:00",
+      "isDeleted": false
+    },
+    {
       "prompt": "creep around",
       "translation": "\u043A\u0440\u0430\u0441\u0442\u0438\u0441\u044F",
       "promptLanguage": "English",
@@ -116,9 +179,9 @@
     },
     {
       "prompt": "dangle",
-      "translation": null,
+      "translation": "\u0437\u0432\u0438\u0441\u0430\u0442\u0438",
       "promptLanguage": "English",
-      "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "modifiedAt": "2026-12-16T22:27:54.3389757+00:00",
       "isDeleted": false
     },
     {
@@ -144,9 +207,9 @@
     },
     {
       "prompt": "devour",
-      "translation": null,
+      "translation": "\u0436\u0435\u0440\u0442\u0438",
       "promptLanguage": "English",
-      "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "modifiedAt": "2026-12-16T22:27:54.3388376+00:00",
       "isDeleted": false
     },
     {
@@ -158,9 +221,16 @@
     },
     {
       "prompt": "diverge",
+      "translation": "\u0440\u043E\u0437\u0445\u043E\u0434\u0438\u0442\u0438\u0441\u044F",
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3387368+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "divinity",
       "translation": null,
       "promptLanguage": "English",
-      "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "modifiedAt": "2026-12-16T22:27:54.3402526+00:00",
       "isDeleted": false
     },
     {
@@ -213,6 +283,20 @@
       "isDeleted": false
     },
     {
+      "prompt": "fervor",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.34012+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "fetching",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3401886+00:00",
+      "isDeleted": false
+    },
+    {
       "prompt": "flee",
       "translation": "\u0442\u0456\u043A\u0430\u0442\u0438",
       "promptLanguage": "English",
@@ -228,9 +312,9 @@
     },
     {
       "prompt": "fringe",
-      "translation": null,
+      "translation": "\u0447\u0443\u0431\u0447\u0438\u043A",
       "promptLanguage": "English",
-      "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "modifiedAt": "2026-12-16T22:27:54.3381306+00:00",
       "isDeleted": false
     },
     {
@@ -269,10 +353,38 @@
       "isDeleted": false
     },
     {
+      "prompt": "haste",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3399736+00:00",
+      "isDeleted": false
+    },
+    {
       "prompt": "hollow",
       "translation": null,
       "promptLanguage": "English",
       "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "incongruous",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3400452+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "kine",
+      "translation": "\u0441\u0442\u0430\u0434\u043E",
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3399325+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "laity",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3402369+00:00",
       "isDeleted": false
     },
     {
@@ -326,9 +438,16 @@
     },
     {
       "prompt": "orb",
+      "translation": "\u0441\u0444\u0435\u0440\u0430",
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3388983+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "overtly",
       "translation": null,
       "promptLanguage": "English",
-      "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "modifiedAt": "2026-12-16T22:27:54.3398632+00:00",
       "isDeleted": false
     },
     {
@@ -350,6 +469,13 @@
       "translation": "\u0432\u043C\u043E\u0441\u0442\u0438\u0442\u0438\u0441\u044F",
       "promptLanguage": "English",
       "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "perversion",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3402687+00:00",
       "isDeleted": false
     },
     {
@@ -381,6 +507,13 @@
       "isDeleted": false
     },
     {
+      "prompt": "pointed",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3396648+00:00",
+      "isDeleted": false
+    },
+    {
       "prompt": "porch",
       "translation": "\u0491\u0430\u043D\u043E\u043A",
       "promptLanguage": "English",
@@ -396,9 +529,9 @@
     },
     {
       "prompt": "pout",
-      "translation": null,
+      "translation": "\u0434\u0443\u0442\u0438 \u0433\u0443\u0431\u0438",
       "promptLanguage": "English",
-      "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "modifiedAt": "2026-12-16T22:27:54.3385964+00:00",
       "isDeleted": false
     },
     {
@@ -413,6 +546,13 @@
       "translation": null,
       "promptLanguage": "English",
       "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "puerile",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3397669+00:00",
       "isDeleted": false
     },
     {
@@ -444,10 +584,31 @@
       "isDeleted": false
     },
     {
+      "prompt": "relentlessly",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3397108+00:00",
+      "isDeleted": false
+    },
+    {
       "prompt": "resplendent",
       "translation": null,
       "promptLanguage": "English",
       "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "revel",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3401577+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "riddle",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3398837+00:00",
       "isDeleted": false
     },
     {
@@ -458,10 +619,24 @@
       "isDeleted": false
     },
     {
+      "prompt": "sermon",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3402195+00:00",
+      "isDeleted": false
+    },
+    {
       "prompt": "sham",
       "translation": "\u0444\u0430\u043B\u044C\u0448\u0438\u0432\u043A\u0430",
       "promptLanguage": "English",
       "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "shed",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3403049+00:00",
       "isDeleted": false
     },
     {
@@ -479,6 +654,20 @@
       "isDeleted": false
     },
     {
+      "prompt": "sinuous",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3401043+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "sip",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.339823+00:00",
+      "isDeleted": false
+    },
+    {
       "prompt": "skulk",
       "translation": null,
       "promptLanguage": "English",
@@ -487,9 +676,9 @@
     },
     {
       "prompt": "slit",
-      "translation": null,
+      "translation": "\u043F\u0440\u043E\u0440\u0456\u0437",
       "promptLanguage": "English",
-      "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "modifiedAt": "2026-12-16T22:27:54.3383656+00:00",
       "isDeleted": false
     },
     {
@@ -500,10 +689,24 @@
       "isDeleted": false
     },
     {
+      "prompt": "snatch",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.339995+00:00",
+      "isDeleted": false
+    },
+    {
       "prompt": "sniff",
       "translation": "\u043D\u044E\u0445\u0430\u0442\u0438",
       "promptLanguage": "English",
       "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "specter",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3390609+00:00",
       "isDeleted": false
     },
     {
@@ -522,9 +725,9 @@
     },
     {
       "prompt": "stalk",
-      "translation": null,
+      "translation": "\u043F\u0435\u0440\u0435\u0441\u043B\u0456\u0434\u0443\u0432\u0430\u0442\u0438",
       "promptLanguage": "English",
-      "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "modifiedAt": "2026-12-16T22:27:54.3389357+00:00",
       "isDeleted": false
     },
     {
@@ -535,6 +738,13 @@
       "isDeleted": false
     },
     {
+      "prompt": "strand",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3401733+00:00",
+      "isDeleted": false
+    },
+    {
       "prompt": "strive",
       "translation": null,
       "promptLanguage": "English",
@@ -542,10 +752,24 @@
       "isDeleted": false
     },
     {
+      "prompt": "stroke",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.339646+00:00",
+      "isDeleted": false
+    },
+    {
       "prompt": "struggle",
       "translation": "\u0431\u043E\u0440\u043E\u0442\u0438\u0441\u044F",
       "promptLanguage": "English",
       "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "strum",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3397491+00:00",
       "isDeleted": false
     },
     {
@@ -557,9 +781,9 @@
     },
     {
       "prompt": "supersede",
-      "translation": null,
+      "translation": "\u0437\u0430\u043C\u0456\u043D\u044E\u0432\u0430\u0442\u0438",
       "promptLanguage": "English",
-      "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "modifiedAt": "2026-12-16T22:27:54.3299323+00:00",
       "isDeleted": false
     },
     {
@@ -571,9 +795,9 @@
     },
     {
       "prompt": "sway",
-      "translation": null,
+      "translation": "\u0445\u0438\u0442\u0430\u0442\u0438\u0441\u044F",
       "promptLanguage": "English",
-      "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "modifiedAt": "2026-12-16T22:27:54.3388666+00:00",
       "isDeleted": false
     },
     {
@@ -584,6 +808,13 @@
       "isDeleted": false
     },
     {
+      "prompt": "tangible",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3401352+00:00",
+      "isDeleted": false
+    },
+    {
       "prompt": "tentative",
       "translation": "\u043F\u043E\u043F\u0435\u0440\u0435\u0434\u043D\u0456\u0439",
       "promptLanguage": "English",
@@ -591,10 +822,24 @@
       "isDeleted": false
     },
     {
+      "prompt": "thrift",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3400123+00:00",
+      "isDeleted": false
+    },
+    {
       "prompt": "thrill",
       "translation": "\u0442\u0440\u0435\u043F\u0435\u0442, \u0445\u0432\u0438\u043B\u044E\u0432\u0430\u043D\u043D\u044F",
       "promptLanguage": "English",
       "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "thrive",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3399018+00:00",
       "isDeleted": false
     },
     {
@@ -634,9 +879,9 @@
     },
     {
       "prompt": "ungodly",
-      "translation": null,
+      "translation": "\u043D\u0435\u0447\u0435\u0441\u0442\u0438\u0432\u0438\u0439",
       "promptLanguage": "English",
-      "modifiedAt": "1970-01-01T00:00:00+00:00",
+      "modifiedAt": "2026-12-16T22:27:54.3387995+00:00",
       "isDeleted": false
     },
     {
@@ -661,6 +906,27 @@
       "isDeleted": false
     },
     {
+      "prompt": "voyeur",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3395313+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "wanton",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3398013+00:00",
+      "isDeleted": false
+    },
+    {
+      "prompt": "whirl",
+      "translation": null,
+      "promptLanguage": "English",
+      "modifiedAt": "2026-12-16T22:27:54.3396003+00:00",
+      "isDeleted": false
+    },
+    {
       "prompt": "worship",
       "translation": null,
       "promptLanguage": "English",
@@ -671,8 +937,8 @@
       "prompt": "\u0456\u0437\u0443\u0441\u0435\u0443\u043A",
       "translation": null,
       "promptLanguage": "English",
-      "modifiedAt": "1970-01-01T00:00:00+00:00",
-      "isDeleted": false
+      "modifiedAt": "2026-12-16T22:27:54.3406194+00:00",
+      "isDeleted": true
     }
   ]
 }
